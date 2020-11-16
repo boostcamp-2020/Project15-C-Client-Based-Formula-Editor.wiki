@@ -1,4 +1,3 @@
-# Overview
 ## 💒 Home
 [Home](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki) 
 
