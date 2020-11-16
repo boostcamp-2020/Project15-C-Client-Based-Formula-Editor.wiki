@@ -3,13 +3,13 @@
 [Home](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki) 
 
 ## 📆 Planning
-:memo: [제품백로그](링크)
-:scroll: [데이터베이스 스키마](링크)
-:page_facing_up: [Api docs](링크)
+:memo: [제품백로그](링크)  
+:scroll: [데이터베이스 스키마](링크)  
+:page_facing_up: [Api docs](링크)  
 
 ## 🔥 Ground Rule
-:100: [Ground Rules](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/Ground-rule)
-:sunny: [Github 사용규칙](링크)  
+:100: [Ground Rules](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/Ground-rule)  
+:sunny: [Github 사용규칙](링크)    
 
 ## 📝 Progress
 <details>
