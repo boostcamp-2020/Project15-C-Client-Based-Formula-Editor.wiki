@@ -9,7 +9,7 @@
 
 :page_facing_up: [Api docs](링크)  
 
-## 🔥 Ground Rule
+## 🔥 Team Rule
 :100: [Ground Rules](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/Ground-rule) 
  
 :sunny: [Github 사용규칙](링크)    
