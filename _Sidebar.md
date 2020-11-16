@@ -7,49 +7,49 @@
 #### :page_facing_up: [Api docs](링크)
 
 <details>
- <summary>:smile:주간 회의</summary>
+ <summary>:smile: 주간 회의</summary>
      <ul>
         <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.10.26-%ED%9A%8C%EC%9D%98%EB%A1%9D'>2020.10.26 회의록</a></li>
       <ul>
 </details>
 
 <details>
-  <summary>:angry:일일 회고</summary>
+  <summary>:angry: 일일 회고</summary>
   <ul> 
      <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.10.26(%EC%9B%94)-%ED%9A%8C%EA%B3%A0'>2020.10.26 회고</a></li>
   </ul>
 </details>
 
 <details>
-  <summary>:cry:주간 회고</summary>
+  <summary>:cry: 주간 회고</summary>
   <ul> 
      <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/week1-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0(2020.10.30)'>1주차 주간 회고(2020.10.30)</a></li>
   </ul>
 </details>
 
 <details>
-  <summary>:angel:데일리 스크럼</summary>
+  <summary>:angel: 데일리 스크럼</summary>
   <ul> 
      <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.10.27--%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>2020.10.27 데일리 스크럼</a></li>
   </ul>
 </details>
 
 <details>
-  <summary>:umbrella:데모</summary>
+  <summary>:umbrella: 데모</summary>
   <ul> 
      <li>1주차 데모 생략</li>
   </ul>
 </details>
 
 <details>
-  <summary>:tea:피어세션</summary>
+  <summary>:tea: 피어세션</summary>
   <ul> 
      <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-(2020.10.30)'>1주차 피어세션 (2020.10.30)</a></li>
   </ul>
 </details>
 
 <details>
-  <summary>:book:학습공유</summary>
+  <summary>:book: 학습공유</summary>
   <ul> 
     <li><a></a></li>
   </ul>
