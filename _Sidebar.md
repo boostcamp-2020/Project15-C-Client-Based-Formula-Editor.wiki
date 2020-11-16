@@ -1,10 +1,10 @@
 # Overview
-#### :house:[Home](Home) 
-#### :100:[Ground Rules](링크)
-#### :sunny:[Github 사용규칙](링크)  
-#### :memo:[제품백로그](링크)
-#### :scroll:[데이터베이스 스키마](링크)
-#### :page_facing_up:[Api docs](링크)
+#### :house: [Home](Home) 
+#### :100: [Ground Rules](링크)
+#### :sunny: [Github 사용규칙](링크)  
+#### :memo: [제품백로그](링크)
+#### :scroll: [데이터베이스 스키마](링크)
+#### :page_facing_up: [Api docs](링크)
 
 <details>
  <summary>:smile:주간 회의</summary>
