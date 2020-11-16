@@ -11,7 +11,7 @@
 ## 🔥 Team Rule
 :100: [Ground Rules](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/Ground-rule) 
  
-:sunny: [Github 사용규칙](링크)    
+:sunny: [Github 사용규칙](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/GitHub-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99)    
 
 ## 📝 Progress
 <details>
