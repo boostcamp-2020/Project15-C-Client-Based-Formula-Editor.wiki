@@ -1,11 +1,17 @@
 # Overview
-#### :house: [Home](Home) 
-#### :100: [Ground Rules](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/Ground-rule)
-#### :sunny: [Github 사용규칙](링크)  
+## 💒 Home
+[Home](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki) 
+
+## 📆 Planning
 #### :memo: [제품백로그](링크)
 #### :scroll: [데이터베이스 스키마](링크)
 #### :page_facing_up: [Api docs](링크)
 
+## 🔥 Ground Rule
+#### :100: [Ground Rules](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/Ground-rule)
+#### :sunny: [Github 사용규칙](링크)  
+
+## 📝 Progress
 <details>
  <summary>:smile: 주간 회의</summary>
      <ul>
@@ -48,10 +54,7 @@
   </ul>
 </details>
 
-<details>
-  <summary>:book: 학습공유</summary>
-  <ul> 
-    <li><a></a></li>
-  </ul>
+## 📚 기술 관련 공유
 
-</details>
+
+
