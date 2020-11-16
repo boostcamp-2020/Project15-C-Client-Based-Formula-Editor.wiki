@@ -17,7 +17,7 @@
 <details>
  <summary>:smile: 주간 회의</summary>
      <ul>
-        <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.10.26-%ED%9A%8C%EC%9D%98%EB%A1%9D'>2020.10.26 회의록</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98-2020.11.16'>1주차 주간 회의 2020.11.16</a></li>
       <ul>
 </details>
 
