@@ -24,7 +24,7 @@
 <details>
   <summary>:angry: 일일 회고</summary>
   <ul> 
-     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.10.26(%EC%9B%94)-%ED%9A%8C%EA%B3%A0'>2020.10.26 회고</a></li>
+     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-17%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[1주차] 2020.11.16 회고</a></li>
   </ul>
 </details>
 
