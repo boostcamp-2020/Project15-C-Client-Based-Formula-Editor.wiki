@@ -43,6 +43,13 @@
 </details>
 
 <details>
+  <summary>:angel: 온라인 미팅</summary>
+  <ul> 
+     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.10.27--%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>2020.10.27 데일리 스크럼</a></li>
+  </ul>
+</details>
+
+<details>
   <summary>:umbrella: 데모</summary>
   <ul> 
      <li>1주차 데모 생략</li>
