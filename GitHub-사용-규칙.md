@@ -1,11 +1,11 @@
 ## Branch 설계
 ```
-    master → 배포된 버전
-    develop → 개발중인 버전
-    feature/[name]-[FE/BE] → 기능 개발
-        ex) feature/loginLayout
-    release → 배포를 준비하는 버전
-    hotfix → master에서 일어난 에러 수정
+master : 배포된 버전
+develop : 개발중인 버전
+feature/[name]-[FE/BE] : 기능 개발
+    ex) feature/loginLayout
+release : 배포를 준비하는 버전
+hotfix : master에서 일어난 에러 수정
 ```
 
 ## Commit 규칙
