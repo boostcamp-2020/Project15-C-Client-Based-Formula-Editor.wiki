@@ -22,7 +22,7 @@
 
 
 ## 📚 Backlog
-[Backlog]()
+[Backlog](https://docs.google.com/spreadsheets/d/1rPyMkLGfgHGmR8eCqGQeus98w69h4oIlmhMdXB36Jw8/edit#gid=0)
 
 ## 🛠 기술 공유
 [0] [예시](예시1)
