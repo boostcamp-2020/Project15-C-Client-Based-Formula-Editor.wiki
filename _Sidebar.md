@@ -2,7 +2,7 @@
 [Home](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki) 
 
 ## 📆 Planning
-:memo: [제품백로그](링크)  
+:memo: [제품백로그](https://docs.google.com/spreadsheets/d/1rPyMkLGfgHGmR8eCqGQeus98w69h4oIlmhMdXB36Jw8/edit#gid=0)  
 
 :scroll: [데이터베이스 스키마](링크)  
 
