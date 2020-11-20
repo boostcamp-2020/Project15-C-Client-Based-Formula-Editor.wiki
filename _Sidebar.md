@@ -17,9 +17,9 @@
 📷 [실행 화면]()
 
 ## ✔️ Team Rule
-✅ [Ground Rules](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/Ground-rule) 
+✅ [그라운드 룰](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/Ground-rule) 
  
-☑️ [Github Rules](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/GitHub-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99)    
+☑️ [깃허브 사용 규칙](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/GitHub-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99)    
 
 ## 📝 Progress
 <details>
