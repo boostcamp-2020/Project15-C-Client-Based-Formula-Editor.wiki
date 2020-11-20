@@ -4,13 +4,14 @@
 ## 📆 Planning
 :memo: [제품백로그](https://docs.google.com/spreadsheets/d/1rPyMkLGfgHGmR8eCqGQeus98w69h4oIlmhMdXB36Jw8/edit#gid=0)  
 
+📋 [요구 사항](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C-%EC%9E%91%EC%84%B1)
+
 :page_facing_up: [Api 명세서](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)  
 
-✨[프로젝트 설계](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84)
+📑 [프로젝트 설계](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84)
 
-✨[요구 사항](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C-%EC%9E%91%EC%84%B1)
 
-✨[기술 스택](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
+⚒️ [기술 스택](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
 
 ## 🔥 Team Rule
 :100: [Ground Rules](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/Ground-rule) 
