@@ -1,5 +1,4 @@
-## ✍Project15-C-Client-Based-Formula-Editor Wiki
-수식편집기 
+# ➕ 수식편집기 위키에 오신걸 환영합니다🎉 ➖
 
 ## 📅 데일리 스크럼
 - 전날에 있었던 TMI 하나씩 이야기하기
