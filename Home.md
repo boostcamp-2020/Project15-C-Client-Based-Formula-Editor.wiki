@@ -25,7 +25,9 @@
 [Backlog](https://docs.google.com/spreadsheets/d/1rPyMkLGfgHGmR8eCqGQeus98w69h4oIlmhMdXB36Jw8/edit#gid=0)
 
 ## 🛠 기술 공유
-[0] [예시](예시1)
+### 📗 [학습 자료 공유](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%ED%95%99%EC%8A%B5-%EC%9E%90%EB%A3%8C-%EA%B3%B5%EC%9C%A0)
+
+### 📘 타입스크립트
 [0] [타입 스크립트란?](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/1.-%ED%83%80%EC%9E%85-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EB%9E%80%3F)
 
 [1] [타입 스크립트 시작하기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/2.-%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EC%8B%9C%EC%9E%91%ED%95%B4%EB%B3%B4%EA%B8%B0)
