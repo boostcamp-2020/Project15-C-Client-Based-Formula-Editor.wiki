@@ -66,10 +66,16 @@
 
 ## 📚 기술 관련 공유
 [학습 자료 공유](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%ED%95%99%EC%8A%B5-%EC%9E%90%EB%A3%8C-%EA%B3%B5%EC%9C%A0)
+
 [타입 스크립트란?](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/1.-%ED%83%80%EC%9E%85-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EB%9E%80%3F)
+
 [타입 스크립트 시작하기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/2.-%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EC%8B%9C%EC%9E%91%ED%95%B4%EB%B3%B4%EA%B8%B0)
+
 [변수와 함수 타입을 정의하기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/3.-%EB%B3%80%EC%88%98%EC%99%80-%ED%95%A8%EC%88%98-%ED%83%80%EC%9E%85%EC%9D%84-%EC%A0%95%EC%9D%98%ED%95%98%EA%B8%B0)
+
 [타입스크립트 적용해보기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/4.-%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EC%A0%81%EC%9A%A9%ED%95%B4%EB%B3%B4%EA%B8%B0)
+
 [인터페이스와 타입 별칭](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/5.-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4%EC%99%80-%ED%83%80%EC%9E%85-%EB%B3%84%EC%B9%AD)
+
 [리액트+타입스크립트로 크롬 확장프로그램 적용하기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EB%A6%AC%EC%95%A1%ED%8A%B8---%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-=-%ED%81%AC%EB%A1%AC-%ED%99%95%EC%9E%A5%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EB%A7%8C%EB%93%A4%EA%B8%B0!)
 
