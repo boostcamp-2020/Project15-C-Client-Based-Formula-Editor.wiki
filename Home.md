@@ -1,13 +1,6 @@
 ## ✍Project15-C-Client-Based-Formula-Editor Wiki
 수식편집기 
 
-## 👩🏻‍💻 Members
-| 🖥️ Full Stack | 🖥️ Full Stack | 🖥️ Full Stack | 🖥️ Full Stack |
-| :----------: |  :--------:  |  :---------: |  :---------: |
-|![image](https://user-images.githubusercontent.com/23556120/99749140-41a24200-2b21-11eb-992a-6221872b3e5e.png)|![image](https://user-images.githubusercontent.com/23556120/99749193-58489900-2b21-11eb-9271-145b292a6080.png)|![image](https://user-images.githubusercontent.com/23556120/99749230-6a2a3c00-2b21-11eb-9801-4e39472ee4a3.png)|![image](https://user-images.githubusercontent.com/23556120/99749255-77472b00-2b21-11eb-8c63-d66d5c73f002.png)|
-| [J032 김동현](https://github.com/dooking) | [J067 문건우](https://github.com/geonwoomun) | [J073 박기호](https://github.com/qkrrlgh519) | [J175 장우영](https://github.com/Woo-Dong93) |
-| 소개 | 소개  | 소개 | 소개 |
-
 ## 📅 데일리 스크럼
 - 전날에 있었던 TMI 하나씩 이야기하기
 - 팀원들 컨디션 체크하기
