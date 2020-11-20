@@ -22,7 +22,7 @@
 
 
 ## 📚 Backlog
-[Backlog](https://docs.google.com/spreadsheets/d/1rPyMkLGfgHGmR8eCqGQeus98w69h4oIlmhMdXB36Jw8/edit#gid=0)
+### [Backlog](https://docs.google.com/spreadsheets/d/1rPyMkLGfgHGmR8eCqGQeus98w69h4oIlmhMdXB36Jw8/edit#gid=0)
 
 ## 🛠 기술 공유
 ### 📗 [학습 자료 공유](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%ED%95%99%EC%8A%B5-%EC%9E%90%EB%A3%8C-%EA%B3%B5%EC%9C%A0)
