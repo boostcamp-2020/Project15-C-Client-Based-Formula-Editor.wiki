@@ -21,6 +21,7 @@
  
 ☑️ [깃허브 사용 규칙](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/GitHub-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99)    
 
+⭕ [코딩 컨벤션 규칙](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98) 
 ## 📝 Progress
 <details>
  <summary>😀 주간 회의</summary>
