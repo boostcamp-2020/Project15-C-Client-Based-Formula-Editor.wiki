@@ -53,6 +53,7 @@
   <summary>😊 온라인 미팅</summary>
   <ul> 
      <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EB%AF%B8%ED%8C%85'>1주차</a></li>
+     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/2%EC%A3%BC%EC%B0%A8-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EB%AF%B8%ED%8C%85'>2주차</a></li>
   </ul>
 </details>
 
