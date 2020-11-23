@@ -84,5 +84,23 @@
 
 [인터페이스와 타입 별칭](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/5.-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4%EC%99%80-%ED%83%80%EC%9E%85-%EB%B3%84%EC%B9%AD)
 
+[연산자를 이용한 타입 정의](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/6.-%EC%97%B0%EC%82%AC%EC%9E%90%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%83%80%EC%9E%85-%EC%A0%95%EC%9D%98)
+
+[이넘이란?](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/7.-%EC%9D%B4%EB%84%98%EC%9D%B4%EB%9E%80%3F)
+
+[클래스 문법](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/8.-%ED%81%B4%EB%9E%98%EC%8A%A4-%EB%AC%B8%EB%B2%95)
+
+[제네릭(Generics)](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/9.-%EC%A0%9C%EB%84%A4%EB%A6%AD(Generics))
+
+[프로젝트에 적용해보기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/10.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90-%EC%A0%81%EC%9A%A9%ED%95%B4%EB%B3%B4%EA%B8%B0)
+
+[타입 추론(Type Inference)](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/11.-%ED%83%80%EC%9E%85-%EC%B6%94%EB%A1%A0(Type-Inference))
+
+[타입 단언 (as) 과 타입 가드 (is)](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/12.-%ED%83%80%EC%9E%85-%EB%8B%A8%EC%96%B8-(as)-%EA%B3%BC-%ED%83%80%EC%9E%85-%EA%B0%80%EB%93%9C-(is))
+
+[타입 호환](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/13.-%ED%83%80%EC%9E%85-%ED%98%B8%ED%99%98)
+
+[타입스크립트의 모듈 시스템](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/14.-%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EC%9D%98-%EB%AA%A8%EB%93%88-%EC%8B%9C%EC%8A%A4%ED%85%9C)
+
 [리액트+타입스크립트로 크롬 확장프로그램 적용하기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EB%A6%AC%EC%95%A1%ED%8A%B8---%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-=-%ED%81%AC%EB%A1%AC-%ED%99%95%EC%9E%A5%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EB%A7%8C%EB%93%A4%EA%B8%B0!)
 
