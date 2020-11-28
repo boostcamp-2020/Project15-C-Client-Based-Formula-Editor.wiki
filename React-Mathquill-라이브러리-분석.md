@@ -1,6 +1,6 @@
 ## Mathquill 라이브러리
 
-> [Mathquill 공식사이트](http://mathquill.com/)
+> [**Mathquill 공식사이트**](http://mathquill.com/)
 
 → 웹 사이트에 **수식 기호를 쉽게 입력** 가능하게 도와주는 라이브러리
 
@@ -14,7 +14,7 @@
 
 ## React-Mathquill 라이브러리
 
-> [React-Mathquill Repository](https://github.com/viktorstrate/react-mathquill)
+> [**React-Mathquill Repository**](https://github.com/viktorstrate/react-mathquill)
 
 → `EditableMathField` : 동적인 수식 편집 컴포넌트
 
