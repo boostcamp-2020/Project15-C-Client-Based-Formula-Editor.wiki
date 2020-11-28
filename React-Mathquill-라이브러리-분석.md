@@ -6,7 +6,7 @@
 
 → **Latex 문법**을 기반으로 수식으로 표현된 상태에서 바로 편집이 가능
 
-→ [**WYSIWYG**](https://ko.wikipedia.org/wiki/%EC%9C%84%EC%A7%80%EC%9C%84%EA%B7%B8)과 [DHTML](https://ko.wikipedia.org/wiki/DHTML)을 이용한 LaTeX 편집기
+→ [**WYSIWYG**](https://ko.wikipedia.org/wiki/%EC%9C%84%EC%A7%80%EC%9C%84%EA%B7%B8)과 [**DHTML**](https://ko.wikipedia.org/wiki/DHTML)을 이용한 LaTeX 편집기
 
 → **키보드 입력, GUI 입력, Tex 지원, 자동 레이아웃 기능 지원**
 
