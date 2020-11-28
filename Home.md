@@ -58,5 +58,5 @@
 ### 📙 React
 
 ### 📓 기타
-[0] [Latex 수식 정리](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EC%88%98%EC%8B%9D-LaTeX-%EC%86%8C%EC%8A%A4)
+[0] [Latex 수식 정리](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EC%88%98%EC%8B%9D-LaTeX-%EC%86%8C%EC%8A%A4)  
 [1] [NPM 모듈 배포하기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EB%82%98%EB%A7%8C%EC%9D%98-%EB%AA%A8%EB%93%88%EC%9D%84-NPM-%EC%82%AC%EC%9D%B4%ED%8A%B8%EC%97%90-%EC%A7%81%EC%A0%91-%EB%B0%B0%ED%8F%AC%ED%95%B4%EB%B3%B4%EA%B8%B0)
