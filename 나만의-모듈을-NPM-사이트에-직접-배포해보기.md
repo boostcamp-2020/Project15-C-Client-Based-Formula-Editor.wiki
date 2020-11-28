@@ -71,7 +71,7 @@
 
 #### 2) npm adduser 혹은 npm login 명령어 입력
 
-#### 3) npm publish
+#### 3) npm publish  
 
 > 참고자료
 - [https://heropy.blog/2019/01/31/node-js-npm-module-publish/](https://heropy.blog/2019/01/31/node-js-npm-module-publish/)
