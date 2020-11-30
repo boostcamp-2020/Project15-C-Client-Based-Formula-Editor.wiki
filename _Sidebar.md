@@ -26,7 +26,7 @@
 <details>
  <summary>😀 주간 회의</summary>
      <ul>
-        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98-2020.11.16'>1주차 주간 회의 2020.11.16</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B1%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98%5D-2020.11.16'>1주차 주간 회의 2020.11.16</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98%5D-2020.11.23'>2주차 주간 회의 2020.11.16</a></li>
       <ul>
 </details>
