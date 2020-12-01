@@ -1,7 +1,7 @@
 ## ✔️ 목표
 
-→ Express + TypeScript + typeORM을 이용하여 서버 세팅하기
-
+→ Express + TypeScript + typeORM을 이용하여 서버 세팅하기  
+→ https://github.com/dooking/Express-Typescript-typeORM-Boilerplate
 ## 🔨 프로젝트 생성 및 기초 설정
 
 ### 1. `npm init —y` : 기초 환경 설정
