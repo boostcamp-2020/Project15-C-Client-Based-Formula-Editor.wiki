@@ -66,4 +66,4 @@
 
 [2] [React Mathquill 라이브러리 분석](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/React-Mathquill-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EB%B6%84%EC%84%9D)
 
-[3] [Express TypeScript typeORM을 이용하여 서버 세팅하기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/Express---TypeScript---typeORM%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-%EC%84%9C%EB%B2%84-%EC%84%B8%ED%8C%85%ED%95%98%EA%B8%B0)  
+[3] [Express + TypeScript + typeORM을 이용하여 서버 세팅하기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/Express---TypeScript---typeORM%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-%EC%84%9C%EB%B2%84-%EC%84%B8%ED%8C%85%ED%95%98%EA%B8%B0)  
