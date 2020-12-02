@@ -127,3 +127,7 @@
 [Express + TypeScript + typeORM을 이용하여 서버 세팅하기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/Express-TypeScript-typeORM%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-%EC%84%9C%EB%B2%84-%EC%84%B8%ED%8C%85%ED%95%98%EA%B8%B0)  
 
 [typeORM 정의](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/typeORM-%EC%A0%95%EB%A6%AC)  
+
+[TypeORM Custom Repository]([https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/TypeORM-Custom-Repository-만들기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/TypeORM-Custom-Repository-%EB%A7%8C%EB%93%A4%EA%B8%B0))
+
+[나만의 Type Validator 함수](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/나만의-type-Validator-함수-만들기)
