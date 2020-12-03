@@ -10,7 +10,7 @@ Null의 경우는 typeof를 사용할시 object로 나온다. 그래서 ≠= nul
 
 Number일 경우는 Number.isFinite를 사용하여 유한한 숫자인지를 검사해주었다.
 
-Array일 경우에는 length 프로퍼티가 있어야하기 때문에 target.length가 유한한 값인지 검사해주었다.
+Array일 경우에는 Array.isArray를 활용하여 확인하였다.
 
 Object, String, Boolean, Undefined는 모두 typeof를 했을 때 type과 같은지를 검사해주었다.
 
@@ -29,7 +29,11 @@ export enum ValidateType {
 }
 
 // target이 type에 맞는지 확인하고, callback이 있다면 callback에 들어 맞는지도 확인
-export const isValidateType = (target: any, type: ValidateType, callback?: (target:any) => boolean) => {
+export function isValidateType<T>(
+  target: T,
+  type: ValidateType,
+  callback?: (target: T) => boolean
+): boolean {
   if (type === ValidateType.Null && target !== null) {
     return false;
   }
@@ -38,7 +42,7 @@ export const isValidateType = (target: any, type: ValidateType, callback?: (targ
     return false;
   }
 
-  if (type === ValidateType.Array && !Number.isFinite(target.length)) return false;
+  if (type === ValidateType.Array && !Array.isArray(target)) return false;
 
   if (
     (type === ValidateType.Object ||
@@ -49,10 +53,11 @@ export const isValidateType = (target: any, type: ValidateType, callback?: (targ
   )
     return false;
 
- if(callback && !callback(target)) return false;
+  if (callback && !callback(target)) return false;
 
   return true;
-};
+}
+
 
 console.log(isValidateType({test: 1, index: 2}, ValidateType.Object,  (target) => {
     if(target.test && target.index && target.aa) return true;
