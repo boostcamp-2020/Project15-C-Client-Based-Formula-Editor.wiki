@@ -56,6 +56,7 @@
      <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-1%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[3주차] 2020.12.01 데일리 스크럼</a></li>
      <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-2%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[3주차] 2020.12.02 데일리 스크럼</a></li>
      <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-3%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[3주차] 2020.12.03 데일리 스크럼</a></li>
+     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-4%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[3주차] 2020.12.04 데일리 스크럼</a></li>
 
  </ul>
 </details>
