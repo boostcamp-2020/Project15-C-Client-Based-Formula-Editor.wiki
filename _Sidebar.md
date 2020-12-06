@@ -137,3 +137,4 @@
 [TypeORM Custom Repository](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/TypeORM-Custom-Repository-만들기)
 
 [나만의 Type Validator 함수](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/나만의-type-Validator-함수-만들기)
+[이미지, 텍스트 다운로드](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80,-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C)
