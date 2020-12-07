@@ -72,6 +72,7 @@
      <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EB%AF%B8%ED%8C%85'>1주차</a></li>
      <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/2%EC%A3%BC%EC%B0%A8-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EB%AF%B8%ED%8C%85'>2주차</a></li>
      <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EB%AF%B8%ED%8C%85'>3주차</a></li>
+     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EB%AF%B8%ED%8C%85'>4주차</a></li>
 
   </ul>
 </details>
