@@ -39,6 +39,8 @@
      <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0'>1주차 주간 회고(2020.11.20)</a></li>
      <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0'>2주차 주간 회고(2020.11.27)</a></li>
      <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0'>3주차 주간 회고(2020.12.04)</a></li>
+     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0-(2020.12.11)'>4주차 주간 회고(2020.12.11)</a></li>
+
   </ul>
 </details>
 
