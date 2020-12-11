@@ -92,6 +92,7 @@
      <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-(2020.11.20)'>1주차 피어세션 (2020.11.20)</a></li>
      <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-(2020.11.27)'>2주차 피어세션 (2020.11.27)</a></li>
     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/20.12.04-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98'>3주차 피어세션 (2020.12.04)</a></li>
+<li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/4%EC%A3%BC%EC%B0%A8--%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-(2020.12.-11)'>4주차 피어세션 (2020.12.11)</a></li>
   </ul>
 </details>
 
