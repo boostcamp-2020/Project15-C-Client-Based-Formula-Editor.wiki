@@ -147,7 +147,7 @@
 
 [나만의 Type Validator 함수](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/나만의-type-Validator-함수-만들기)
 
-[이미지, 텍스트 다운로드](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80,-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C))
+[이미지, 텍스트 다운로드](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80,-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C)
 
 [react에서 Clipboard API 사용하기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/React%EC%97%90%EC%84%9C-Clipboard-API-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0-(%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%B3%B5%EC%82%AC%ED%95%98%EA%B8%B0))
 
