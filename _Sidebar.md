@@ -128,3 +128,5 @@
 [QR Code](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/QR-Code)
 
 [useDebounce, useThrottle](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/useDebounce,-useThrottle)
+
+[TypeScript React에 Redux 적용하기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/TypeScript---React%EC%97%90-Redux-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
