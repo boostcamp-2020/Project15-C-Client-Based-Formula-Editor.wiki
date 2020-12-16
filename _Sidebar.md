@@ -26,80 +26,66 @@
 ⭕ [코딩 컨벤션 규칙](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98) 
 ## 📝 Progress
 <details>
- <summary>😀 주간 회의</summary>
-     <ul>
+ <summary> 🌿 1주차 Progress </summary>     
+      <ul>
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98-(2020.11.16)'>[1주차] 주간 회의 (2020.11.16)</a></li>
-        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98-(2020.11.23)'>[2주차] 주간 회의 (2020.11.23)</a></li>
-        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98-(2020.11.30)'>[3주차] 주간 회의 (2020.11.30)</a></li>
-        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98-(2020.12.07)'>[4주차] 주간 회의 (2020.12.07)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EB%AF%B8%ED%8C%85'>[1주차] 멘토님과의 만남 (2020.11.16) </a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-17%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[1주차] 데일리 스크럼 (2020.11.17) </a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-18%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[1주차] 데일리 스크럼 (2020.11.18) </a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-19%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[1주차] 데일리 스크럼 (2020.11.19) </a></li> 
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-20%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[1주차] 데일리 스크럼 (2020.11.20) </a></li> 
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-(2020.11.20)'>[1주차] 피어세션 (2020.11.20)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0'>[1주차] 주간 회고 (2020.11.20)</a></li>
       </ul>
 </details>
-
 <details>
-  <summary>😄 주간 회고</summary>
-  <ul> 
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0'>1주차 주간 회고(2020.11.20)</a></li>
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0'>2주차 주간 회고(2020.11.27)</a></li>
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0'>3주차 주간 회고(2020.12.04)</a></li>
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0'>4주차 주간 회고(2020.12.11)</a></li>
-
-  </ul>
+ <summary> ☘️ 2주차 Progress </summary>     
+      <ul>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98-(2020.11.23)'>[2주차] 주간 회의 (2020.11.23)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/2%EC%A3%BC%EC%B0%A8-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EB%AF%B8%ED%8C%85'>[2주차] 멘토님과의 만남 (2020.11.23)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-2020.11.23-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[2주차] 데일리 스크럼 (2020.11.23) </a></li> 
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-23%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[2주차] 데일리 스크럼 (2020.11.24) </a></li> 
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-25%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[2주차] 데일리 스크럼 (2020.11.25) </a></li> 
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-26%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[2주차] 데일리 스크럼 (2020.11.26) </a></li> 
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-27%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[2주차] 데일리 스크럼 (2020.11.27) </a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-(2020.11.27)'>[2주차] 피어세션 (2020.11.27)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0'>[2주차] 주간 회고 (2020.11.27)</a></li>
+      </ul>
 </details>
-
 <details>
-  <summary>😎 데일리 스크럼</summary>
-  <ul> 
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-17%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[1주차] 2020.11.17 데일리 스크럼</a></li>
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-18%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[1주차] 2020.11.18 데일리 스크럼</a></li>
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-19%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[1주차] 2020.11.19 데일리 스크럼</a></li> 
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-20%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[1주차] 2020.11.20 데일리 스크럼</a></li> 
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-2020.11.23-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[2주차] 2020.11.23 데일리 스크럼</a></li> 
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-23%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[2주차] 2020.11.24 데일리 스크럼</a></li> 
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-25%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[2주차] 2020.11.25 데일리 스크럼</a></li> 
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-26%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[2주차] 2020.11.26 데일리 스크럼</a></li> 
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-27%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[2주차] 2020.11.27 데일리 스크럼</a></li>
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-30%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[3주차] 2020.11.30 데일리 스크럼</a></li>
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-1%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[3주차] 2020.12.01 데일리 스크럼</a></li>
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-2%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[3주차] 2020.12.02 데일리 스크럼</a></li>
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-3%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[3주차] 2020.12.03 데일리 스크럼</a></li>
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-4%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[3주차] 2020.12.04 데일리 스크럼</a></li>
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-7%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[4주차] 2020.12.07 데일리 스크럼</a></li>
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-8%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[4주차] 2020.12.08 데일리 스크럼</a></li>
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-9%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[4주차] 2020.12.09 데일리 스크럼</a></li>
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-10%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[4주차] 2020.12.10 데일리 스크럼</a></li>
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-11%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[4주차] 2020.12.11 데일리 스크럼</a></li>
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B5%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-14%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[5주차] 2020.12.14 데일리 스크럼</a></li>
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B5%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-15%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[5주차] 2020.12.15 데일리 스크럼</a></li>
-
- </ul>
+ <summary> 🍀 3주차 Progress </summary>     
+      <ul>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98-(2020.11.30)'>[3주차] 주간 회의 (2020.11.30)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EB%AF%B8%ED%8C%85'>[3주차] 멘토님과의 만남 (2020.11.30)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-30%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[3주차] 데일리 스크럼 (2020.11.30) </a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-1%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[3주차] 데일리 스크럼 (2020.12.01) </a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-2%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[3주차] 데일리 스크럼 (2020.12.02) </a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-3%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[3주차] 데일리 스크럼 (2020.12.03)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-4%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[3주차] 데일리 스크럼 (2020.12.04) </a></li>
+       <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/20.12.04-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98'>[3주차] 피어세션 (2020.12.04)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0'>[3주차] 주간 회고 (2020.12.04)</a></li>
+      </ul>
 </details>
-
 <details>
-  <summary>😊 온라인 미팅</summary>
-  <ul> 
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EB%AF%B8%ED%8C%85'>1주차</a></li>
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/2%EC%A3%BC%EC%B0%A8-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EB%AF%B8%ED%8C%85'>2주차</a></li>
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EB%AF%B8%ED%8C%85'>3주차</a></li>
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EB%AF%B8%ED%8C%85'>4주차</a></li>
-
-  </ul>
+ <summary> 🍁 4주차 Progress </summary>     
+      <ul>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98-(2020.12.07)'>[4주차] 주간 회의 (2020.12.07)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EB%AF%B8%ED%8C%85'>[4주차] 멘토님과의 만남</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-7%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[4주차] 데일리 스크럼 (2020.12.07)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-8%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[4주차] 데일리 스크럼 (2020.12.08)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-9%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[4주차] 데일리 스크럼 (2020.12.09)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-10%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[4주차] 데일리 스크럼 (2020.12.10)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-11%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[4주차] 데일리 스크럼 (2020.12.11)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/4%EC%A3%BC%EC%B0%A8--%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-(2020.12.-11)'>[4주차] 피어 세션 (2020.12.11)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0'>[4주차] 주간 회고 (2020.12.11)</a></li>
+      </ul>
 </details>
-
 <details>
-  <summary>😝 데모</summary>
-  <ul> 
-     <li>1주차 데모 생략</li>
-  </ul>
-</details>
-
-<details>
-  <summary>🤗 피어세션</summary>
-  <ul> 
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-(2020.11.20)'>1주차 피어세션 (2020.11.20)</a></li>
-     <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-(2020.11.27)'>2주차 피어세션 (2020.11.27)</a></li>
-    <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/20.12.04-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98'>3주차 피어세션 (2020.12.04)</a></li>
-<li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/4%EC%A3%BC%EC%B0%A8--%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-(2020.12.-11)'>4주차 피어세션 (2020.12.11)</a></li>
-  </ul>
+ <summary> 🌲 5주차 Progress </summary>     
+      <ul>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B5%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-14%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[5주차] 데일리 스크럼 (2020.12.14) </a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B5%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-15%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[5주차] 데일리 스크럼 (2020.12.15) </a></li>
+      </ul>
 </details>
 
 ## 📚 기술 관련 공유
