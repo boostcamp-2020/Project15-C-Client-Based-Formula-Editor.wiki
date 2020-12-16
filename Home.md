@@ -29,7 +29,7 @@
 #### [6] [typeORM Entity 접근하기 위한 방법](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/TypeORM-Entity-%EC%A0%91%EA%B7%BC%ED%95%98%EA%B8%B0)
 
 
-## 📖 기술 관련 공유
+## 🛠️ 기술 관련 공유
 #### [0] [React와 Typescript을 이용하여 크롬 확장프로그램 개발 환경 설정하기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EB%A6%AC%EC%95%A1%ED%8A%B8---%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-=-%ED%81%AC%EB%A1%AC-%ED%99%95%EC%9E%A5%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EB%A7%8C%EB%93%A4%EA%B8%B0!)
 #### [1] [Express TypeScript typeORM을 이용하여 서버 세팅하기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/Express-TypeScript-typeORM%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-%EC%84%9C%EB%B2%84-%EC%84%B8%ED%8C%85%ED%95%98%EA%B8%B0)
 #### [2] [나만의 모듈을 NPM 사이트에 직접 배포해보기!](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EB%82%98%EB%A7%8C%EC%9D%98-%EB%AA%A8%EB%93%88%EC%9D%84-NPM-%EC%82%AC%EC%9D%B4%ED%8A%B8%EC%97%90-%EC%A7%81%EC%A0%91-%EB%B0%B0%ED%8F%AC%ED%95%B4%EB%B3%B4%EA%B8%B0)
