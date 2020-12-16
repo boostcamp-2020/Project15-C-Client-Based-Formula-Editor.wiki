@@ -1,8 +1,12 @@
 ## API
 
-### 사용자
+### 사용자 (auth)
+title | method | url
+----- | ------ | ---
+로그인 | POST | /login
+자동 로그인 | POST | /autologin
 
-### 즐겨찾기
+### 즐겨찾기 (favorite)
 title | method | url
 ----- | ------ | ---
 조회 | GET | /stars
