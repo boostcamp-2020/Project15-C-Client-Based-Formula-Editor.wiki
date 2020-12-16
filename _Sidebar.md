@@ -42,7 +42,7 @@
  <summary> ☘️ 2주차 Progress </summary>     
       <ul>
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98-(2020.11.23)'>[2주차] 주간 회의 (2020.11.23)</a></li>
-        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/2%EC%A3%BC%EC%B0%A8-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EB%AF%B8%ED%8C%85'>[2주차] 멘토님과의 만남 (2020.11.23)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-%EB%A9%98%ED%86%A0%EB%8B%98%EA%B3%BC%EC%9D%98-%EB%A7%8C%EB%82%A8-(2020.11.23)'>[2주차] 멘토님과의 만남 (2020.11.23)</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-2020.11.23-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[2주차] 데일리 스크럼 (2020.11.23) </a></li> 
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-23%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[2주차] 데일리 스크럼 (2020.11.24) </a></li> 
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-25%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[2주차] 데일리 스크럼 (2020.11.25) </a></li> 
