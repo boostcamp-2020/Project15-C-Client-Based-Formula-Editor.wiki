@@ -84,8 +84,10 @@
  <summary> 🌲 5주차 Progress </summary>     
       <ul>
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B5%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98-(2020.12.14)'>[5주차] 주간 회의 (2020.12.14)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B5%EC%A3%BC%EC%B0%A8%5D-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EB%AF%B8%ED%8C%85'>[5주차] 멘토님과의 만남</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B5%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-14%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[5주차] 데일리 스크럼 (2020.12.14) </a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B5%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-15%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[5주차] 데일리 스크럼 (2020.12.15) </a></li>
+
       </ul>
 </details>
 
