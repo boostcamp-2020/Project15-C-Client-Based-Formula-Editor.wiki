@@ -22,39 +22,11 @@
 ## 🍴 기술 특장점
 ### [수식셰프](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EC%88%98%EC%8B%9D%EC%85%B0%ED%94%84-%EA%B8%B0%EC%88%A0-%ED%8A%B9%EC%9E%A5%EC%A0%90)
 
-## 📚 기술 공유
+## 📚 학습 정리
+
 ### 📕 [학습 자료 링크 공유](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%ED%95%99%EC%8A%B5-%EC%9E%90%EB%A3%8C-%EA%B3%B5%EC%9C%A0)
 
-### 📘 Typescript
-
-[1] [타입 스크립트란?](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/1.-%ED%83%80%EC%9E%85-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EB%9E%80%3F)
-
-[2] [타입 스크립트 시작하기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/2.-%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EC%8B%9C%EC%9E%91%ED%95%B4%EB%B3%B4%EA%B8%B0)
-
-[3] [변수와 함수 타입을 정의하기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/3.-%EB%B3%80%EC%88%98%EC%99%80-%ED%95%A8%EC%88%98-%ED%83%80%EC%9E%85%EC%9D%84-%EC%A0%95%EC%9D%98%ED%95%98%EA%B8%B0)
-
-[4] [타입스크립트 적용해보기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/4.-%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EC%A0%81%EC%9A%A9%ED%95%B4%EB%B3%B4%EA%B8%B0)
-
-[5] [인터페이스와 타입 별칭](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/5.-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4%EC%99%80-%ED%83%80%EC%9E%85-%EB%B3%84%EC%B9%AD)
-
-[6] [연산자를 이용한 타입 정의](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/6.-%EC%97%B0%EC%82%AC%EC%9E%90%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%83%80%EC%9E%85-%EC%A0%95%EC%9D%98)
-
-[7] [이넘이란?](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/7.-%EC%9D%B4%EB%84%98%EC%9D%B4%EB%9E%80%3F)
-
-[8] [클래스 문법](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/8.-%ED%81%B4%EB%9E%98%EC%8A%A4-%EB%AC%B8%EB%B2%95)
-
-[9] [제네릭(Generics)](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/9.-%EC%A0%9C%EB%84%A4%EB%A6%AD(Generics))
-
-[10] [프로젝트에 적용해보기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/10.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90-%EC%A0%81%EC%9A%A9%ED%95%B4%EB%B3%B4%EA%B8%B0)
-
-[11] [타입 추론(Type Inference)](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/11.-%ED%83%80%EC%9E%85-%EC%B6%94%EB%A1%A0(Type-Inference))
-
-[12] [타입 단언 (as) 과 타입 가드 (is)](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/12.-%ED%83%80%EC%9E%85-%EB%8B%A8%EC%96%B8-(as)-%EA%B3%BC-%ED%83%80%EC%9E%85-%EA%B0%80%EB%93%9C-(is))
-
-[13] [타입 호환](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/13.-%ED%83%80%EC%9E%85-%ED%98%B8%ED%99%98)
-
-[14] [타입스크립트의 모듈 시스템](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/14.-%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EC%9D%98-%EB%AA%A8%EB%93%88-%EC%8B%9C%EC%8A%A4%ED%85%9C)  
-
+### 📘 [Typescript 학습 정리]()
 [15] [Typescript Webpack Alias 설정](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/Typescript-Webpack-Alias-%EC%84%A4%EC%A0%95)
 
 ### 📗 Browser Extension
