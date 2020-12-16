@@ -129,3 +129,5 @@
 [공학용 계산기 만들기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EA%B3%B5%ED%95%99%EC%9A%A9-%EA%B3%84%EC%82%B0%EA%B8%B0-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 
 [TypeScript + react-frame-component에 Emotion 적용하기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/TypeScript---react-frame-component%EC%97%90-Emotion-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
+
+[jest + @react testing library 로 Redux 사용하는 컴포넌트 테스트하기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/jeset---@react-testing-library-%EB%A1%9C-Redux-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%ED%85%8C%EC%8A%A4%ED%8A%B8%ED%95%98%EA%B8%B0)
