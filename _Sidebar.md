@@ -34,7 +34,7 @@
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-18%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[1주차] 데일리 스크럼 (2020.11.18) </a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-19%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[1주차] 데일리 스크럼 (2020.11.19) </a></li> 
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-20%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[1주차] 데일리 스크럼 (2020.11.20) </a></li> 
-        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98-(2020.11.20)'>[1주차] 피어세션 (2020.11.20)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98-(2020.11.20)'>[1주차] 피어 세션 (2020.11.20)</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0'>[1주차] 주간 회고 (2020.11.20)</a></li>
       </ul>
 </details>
@@ -48,7 +48,7 @@
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-25%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[2주차] 데일리 스크럼 (2020.11.25) </a></li> 
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-26%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[2주차] 데일리 스크럼 (2020.11.26) </a></li> 
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-27%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[2주차] 데일리 스크럼 (2020.11.27) </a></li>
-        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98-(2020.11.27)'>[2주차] 피어세션 (2020.11.27)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98-(2020.11.27)'>[2주차] 피어 세션 (2020.11.27)</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0'>[2주차] 주간 회고 (2020.11.27)</a></li>
       </ul>
 </details>
@@ -62,7 +62,7 @@
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-2%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[3주차] 데일리 스크럼 (2020.12.02) </a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-3%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[3주차] 데일리 스크럼 (2020.12.03)</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-4%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[3주차] 데일리 스크럼 (2020.12.04) </a></li>
-       <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/20.12.04-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98'>[3주차] 피어세션 (2020.12.04)</a></li>
+       <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/20.12.04-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98'>[3주차] 피어 세션 (2020.12.04)</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0'>[3주차] 주간 회고 (2020.12.04)</a></li>
       </ul>
 </details>
