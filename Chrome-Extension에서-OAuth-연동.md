@@ -15,7 +15,7 @@
 ## 2. Chrome Extension 환경에서의 문제점
 - (0번) Callback URL이 없으며, 해당 페이지를 구현할 수 없음
 - (1번) Extension 환경이라 공식적인 Homepage URL을 가질 수 없어서, Homepage URL과 Callback URL을 명시할 수가 없음
-- 위의 문제로 인해서 로그인 화면을 띄웠을 때 입력 화면이 아닌 오류 화면 출력
+- 위의 문제로 인해서 로그인 화면을 띄웠을 때 입력 화면이 아닌 오류 화면 출력 (올바르지 않은 URL)
 
 <br/>
 
