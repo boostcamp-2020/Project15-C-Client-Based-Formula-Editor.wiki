@@ -6,6 +6,7 @@ Redux를 사용하기 위해서는 Provider 안에서만 사용해야한다. 그
 
 그래서  [Redux 공식 홈페이지](https://redux.js.org/recipes/writing-tests#connected-components)에서 소개돼있는 방법으로 test-util.tsx를 만들어보았다.
 
+**lib/utils/test-util.tsx**
 ```tsx
 import React from 'react';
 import { render as rtlRender } from '@testing-library/react';
