@@ -19,9 +19,6 @@
 ### [Backlog](https://docs.google.com/spreadsheets/d/1rPyMkLGfgHGmR8eCqGQeus98w69h4oIlmhMdXB36Jw8/edit#gid=0)
 ### [Wireframe](https://docs.google.com/presentation/d/1wk5xqB_xSWYj5El1yakyS3LXiKF6x6aYwnkuRvhL_C8/edit#slide=id.gac2f447a5a_0_11)
 
-## 🍴 기술 특장점
-### [수식셰프](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EC%88%98%EC%8B%9D%EC%85%B0%ED%94%84-%EA%B8%B0%EC%88%A0-%ED%8A%B9%EC%9E%A5%EC%A0%90)
-
 ## 📚 학습 정리
 
 ### 📕 [학습 자료 링크 공유](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%ED%95%99%EC%8A%B5-%EC%9E%90%EB%A3%8C-%EA%B3%B5%EC%9C%A0)
