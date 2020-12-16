@@ -6,15 +6,15 @@
 
 📑 [프로젝트 설계](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84)
 
+📓 [Api 명세서](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)  
+
 📖 [제품 백로그](https://docs.google.com/spreadsheets/d/1rPyMkLGfgHGmR8eCqGQeus98w69h4oIlmhMdXB36Jw8/edit#gid=0)  
 
 📺 [화면 기획서](https://docs.google.com/presentation/d/1wk5xqB_xSWYj5El1yakyS3LXiKF6x6aYwnkuRvhL_C8/edit)  
 
-📓 [Api 명세서](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)  
-
 ⚒️ [기술 스택](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
 
-🍴 [기술 특장점](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EC%88%98%EC%8B%9D%EC%85%B0%ED%94%84-%EA%B8%B0%EC%88%A0-%ED%8A%B9%EC%9E%A5%EC%A0%90)
+⚙️ [기술 특장점](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EC%88%98%EC%8B%9D%EC%85%B0%ED%94%84-%EA%B8%B0%EC%88%A0-%ED%8A%B9%EC%9E%A5%EC%A0%90)
 
 📷 [실행 화면]()
 
