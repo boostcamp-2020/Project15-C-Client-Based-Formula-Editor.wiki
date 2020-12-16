@@ -12,11 +12,15 @@
 
 📺 [화면 기획서](https://docs.google.com/presentation/d/1wk5xqB_xSWYj5El1yakyS3LXiKF6x6aYwnkuRvhL_C8/edit)  
 
+## 📽️ Project
+
+📖 [도움말](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EB%8F%84%EC%9B%80%EB%A7%90)  
+
+📷 [실행 화면]()
+
 ⚒️ [기술 스택](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
 
 ⚙️ [기술 특장점](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EC%88%98%EC%8B%9D%EC%85%B0%ED%94%84-%EA%B8%B0%EC%88%A0-%ED%8A%B9%EC%9E%A5%EC%A0%90)
-
-📷 [실행 화면]()
 
 ## ✔️ Team Rule
 ✅ [그라운드 룰](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/Ground-rule) 
