@@ -127,3 +127,5 @@
 [우리가 사용한 custom hook](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EC%9A%B0%EB%A6%AC%EA%B0%80-%EC%82%AC%EC%9A%A9%ED%95%9C-Custom-Hook)
 
 [공학용 계산기 만들기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EA%B3%B5%ED%95%99%EC%9A%A9-%EA%B3%84%EC%82%B0%EA%B8%B0-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+
+[TypeScript + react-frame-component에 Emotion 적용하기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/TypeScript---react-frame-component%EC%97%90-Emotion-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
