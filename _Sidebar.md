@@ -14,6 +14,8 @@
 
 ⚒️ [기술 스택](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
 
+🍴 [기술 특장점](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EC%88%98%EC%8B%9D%EC%85%B0%ED%94%84-%EA%B8%B0%EC%88%A0-%ED%8A%B9%EC%9E%A5%EC%A0%90)
+
 📷 [실행 화면]()
 
 ## ✔️ Team Rule
@@ -99,8 +101,6 @@
 <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/4%EC%A3%BC%EC%B0%A8--%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-(2020.12.-11)'>4주차 피어세션 (2020.12.11)</a></li>
   </ul>
 </details>
-
-## 🍴 기술 특장점(https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EC%88%98%EC%8B%9D%EC%85%B0%ED%94%84-%EA%B8%B0%EC%88%A0-%ED%8A%B9%EC%9E%A5%EC%A0%90)
 
 ## 📚 기술 관련 공유
 [학습 자료 링크 공유](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%ED%95%99%EC%8A%B5-%EC%9E%90%EB%A3%8C-%EA%B3%B5%EC%9C%A0)
