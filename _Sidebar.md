@@ -76,7 +76,7 @@
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-9%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[4주차] 데일리 스크럼 (2020.12.09)</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-10%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[4주차] 데일리 스크럼 (2020.12.10)</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-12%EC%9B%94-11%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>[4주차] 데일리 스크럼 (2020.12.11)</a></li>
-        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D--%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98-(2020.12.-11)'>[4주차] 피어 세션 (2020.12.11)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98-(2020.12.04)'>[4주차] 피어 세션 (2020.12.11)</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0'>[4주차] 주간 회고 (2020.12.11)</a></li>
       </ul>
 </details>
