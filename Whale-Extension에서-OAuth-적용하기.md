@@ -39,9 +39,9 @@ chrome.windows.create(
 
 3. **chrome.tabs.onUpdated** 함수를 통해 **변경된 탭 감지 이벤트 등록**  
 
-3-1. [https://nid.naver.com/oauth2.0](https://nid.naver.com/oauth2.0에) url 에 요청을 보내면 code값이 포함된 redirect url으로 팝업 창이 바뀌는 과정에서, tabs.onUpdated 함수가 변경을 감지
+> [https://nid.naver.com/oauth2.0](https://nid.naver.com/oauth2.0에) url 에 요청을 보내면 code값이 포함된 redirect url으로 팝업 창이 바뀌는 과정에서, tabs.onUpdated 함수가 변경을 감지
 
-4. redirect url에서 code값 추출 후, server에 code값 전송 (4번 과정)
+4. redirect url에서 code값 추출 후, server에 code값 전송 **(4번 과정)**
 
 ```tsx
 const chromeEvnet = (tabId, changeInfo, tab) => {
@@ -65,11 +65,11 @@ const chromeEvnet = (tabId, changeInfo, tab) => {
 }
 ```
 
-5. server에서는 code값을 통해 **access token**을 반환받음 (5,6,7,8번 과정)
+5. server에서는 code값을 통해 **access token**을 반환받음 **(5,6,7,8번 과정)**
 
-6. 유저 정보를 DB에 저장 후, client에 유저 정보를 반환해줌 (9번 과정)
+6. 유저 정보를 DB에 저장 후, client에 유저 정보를 반환해줌 **(9번 과정)**
 
-7. **sendResponse**를 통해 **content script**에 **data**를 넘겨줌 (10번 과정)
+7. **sendResponse**를 통해 **content script**에 **data**를 넘겨줌 **(10번 과정)**
 
 ```tsx
 sendResponse(data);
