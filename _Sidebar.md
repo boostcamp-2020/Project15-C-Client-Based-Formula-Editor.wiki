@@ -124,3 +124,4 @@
 #### [Chrome Extension에서 OAuth 연동](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/Chrome-Extension%EC%97%90%EC%84%9C-OAuth-%EC%97%B0%EB%8F%99)
 #### [Chrome Extension 배포 과정](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/Chrome-Extension-%EB%B0%B0%ED%8F%AC-%EA%B3%BC%EC%A0%95)
 #### [네이버 아이디로 로그인 검수](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/%EB%84%A4%EC%9D%B4%EB%B2%84-%EC%95%84%EC%9D%B4%EB%94%94%EB%A1%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B2%80%EC%88%98)
+#### [TypeScript Jest + @React-testing-library로 간단한 테스트해보기](https://github.com/boostcamp-2020/Project15-C-Client-Based-Formula-Editor/wiki/TypeScript-Jest---@React-testing-library%EB%A1%9C-%EA%B0%84%EB%8B%A8%ED%95%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8%ED%95%B4%EB%B3%B4%EA%B8%B0)
