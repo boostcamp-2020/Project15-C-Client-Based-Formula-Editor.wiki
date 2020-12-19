@@ -27,7 +27,9 @@
 2. 추가 입력란도 자신의 서비스에 맞게 잘 채워줍니다.
 
 <br/>
+
 ### 2. 개인 정보 보호
+
 ![image](https://user-images.githubusercontent.com/23556120/102692061-465b3280-4254-11eb-911f-79584af60f36.png)
 
 1. manifest.json에서 permission에 추가한 부분에 관련해서 이유를 작성해줍니다.
