@@ -20,4 +20,45 @@
 <br/>
 
 ## 3. Chrome Extension 환경에서의 해결 방법
-- Identity API 좀 더 공부 후 추가 예정
+- Identity API의 launchWebAuthFlow (details: WebAuthFlowDetails, callback: function)
+   - 첫번째 매개변수로 들어간 객체의 URL을 이용해서 인증 흐름을 진행합니다.
+   - 이 함수는 Google이 아닌 다른 서비스의 인증 흐름을 가능하게 해줍니다.
+   - https://<app-id>.chromiumapp.org와 일치하는 URL로 redirect하면 창이 닫히고, 최종 redirect URL이 callback 함수로 전달된다.
+   - callback 함수는 redirect URL을 매개변수로 받습니다.
+   ```js
+   (responseURL: string) => {...}
+   ```
+- IdentityAPI의 launchWebAuthFlow를 활용하면 URL문제와 상관없이 OAuth를 구현할 수 있습니다.
+
+## 4. 전체 소스 코드
+```
+   chrome.identity.launchWebAuthFlow(
+      {
+        url: `https://nid.naver.com/oauth2.0/authorize
+						?response_type=code
+						&client_id=${CLIENT_ID}
+						&redirect_uri=${REDIRECT_URL}
+						&state=${STATE}`,
+        interactive: true,
+      },
+
+      function (redirect_url) {
+        const code = redirect_url.split('code=')[SECOND_ELEM_INDEX].split('&')[FIRST_ELEM_INDEX];
+        const body = { code: code };
+        fetch('${서버쪽 인증 관련 API URL}', {
+          method: 'POST',
+          body: JSON.stringify(body),
+          headers: {
+            'Content-Type': 'application/json',
+          },
+        })
+          .then((res) => res.json())
+          .then((data) => {
+            // 서버쪽에서 인증 후 받은 값 처리하는 로직
+          })
+          .catch((error) => {
+            sendResponse({ error: '로그인 에러' });
+          });
+      }
+    );
+```
