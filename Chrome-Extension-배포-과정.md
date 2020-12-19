@@ -3,12 +3,14 @@
 ## 검수 과정 (Extension 프로그램이 완성되어있다는 가정하에서 진행합니다)
 
 ### 0. 새 항목 추가
+
 ![image](https://user-images.githubusercontent.com/23556120/102691826-c1234e00-4252-11eb-8c4a-23ce53dd7849.png)
 
 1. Chrome Web Store에 로그인을 진행합니다. 새 항목을 누릅니다.
 2. 완성한 Extension 소스를 압축을 진행하고, 압축한 파일을 새 항목 추가에 넣어줍니다.
 
 ### 1. 스토어 등록 정보
+
 ![image](https://user-images.githubusercontent.com/23556120/102691916-5aeafb00-4253-11eb-884f-b326a345a92f.png)
 
 1. 스토어 등록 정보에 패키지 제목과 요약은 manifest.json의 파일을 기반으로 채워집니다.
@@ -36,7 +38,9 @@
 2. 하단에 사용자 데이터 사용 부분은 본인의 서비스에 맞게 작성해줍니다.
 
 <br/>
+
 ### 3. 가격 및 배포
+
 1. 이 부분도 본인의 서비스에 맞게 작성해줍니다.
 
 
