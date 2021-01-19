@@ -1,6 +1,6 @@
 useDebounce와 useThrottle은 debounce와 throttle이 적용된 함수를 반환해주는 hook이다.
 
-timer를 useRef로 하여 리렌더링 되도 timer가 초기화 되는 현상을 막는다.
+timer를 useRef로 하여 리렌더링 돼도 timer가 초기화 되는 현상을 막는다.
 
 callback 함수의 타입 추론을 잘하게 하기 위해서 <T extends any[]> 를 generic으로 받는다. 이렇게 하는 이유는 ...params 형태로 여러 개의 인자를 받을 수 있게 하기 위해서이다. callback 함수의 인자가 몇개가 들어올지 모르니 위 방식으로 해결하였다.
 
